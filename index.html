@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="id" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bahasa Tengah: skill novel Indonesia</title>
+<meta name="description" content="Skill Claude Code untuk menulis ulang novel Indonesia: tidak baku kaku, tidak gaul. Pemeriksa bab langsung di browser.">
+<meta property="og:title" content="Bahasa Tengah">
+<meta property="og:description" content="Novel Indonesia yang rapi tanpa jadi kaku. Skill Claude Code dan pemeriksa bab.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<script>try{const t=localStorage.getItem('bt-theme');if(t)document.documentElement.dataset.theme=t;const l=localStorage.getItem('bt-lang');if(l)document.documentElement.lang=l}catch(e){}</script>
+</head>
+<body>
+<canvas id="scene" aria-hidden="true"></canvas>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="top">
+  <a class="brand" href="#top"><span class="mark" aria-hidden="true"></span>Bahasa Tengah</a>
+  <nav class="links">
+    <a href="#masalah" data-i="nav1">Masalah</a>
+    <a href="#register" data-i="nav2">Register</a>
+    <a href="#cek" data-i="nav3">Cek bab</a>
+    <a href="#pasang" data-i="nav4">Pasang</a>
+  </nav>
+  <div class="tools">
+    <button class="tool" id="lang" aria-label="Ganti bahasa">EN</button>
+    <button class="tool" id="theme" aria-label="Ganti tema"><svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9Z"/></svg></button>
+    <a class="tool gh" href="https://github.com/bryankwandou/novel-bahasa-tengah" aria-label="GitHub"><svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.2.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0C17 3.9 18 4.2 18 4.2c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .4.2.7.8.6A11.5 11.5 0 0 0 12 .5Z"/></svg></a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <p class="eyebrow" data-i="eyebrow">Skill Claude Code untuk penulis novel Indonesia</p>
+    <h1><span data-i="h1a">Tidak kaku.</span><br><em data-i="h1b">Tidak gaul.</em></h1>
+    <p class="lede" data-i="lede">Kata gaul dan potongan kalimat ditulis ulang menjadi prosa yang mengalir, dengan plot, nama, dan dialog yang tetap sama. Dibuat dari dua penilaian kurator yang memberi nilai 1 dan 3 dari 10.</p>
+    <div class="cta">
+      <a class="btn primary" href="#cek" data-i="cta1">Cek bab sekarang</a>
+      <a class="btn" href="#pasang" data-i="cta2">Pasang skill</a>
+    </div>
+    <p class="scrollhint" data-i="hint">Gulir. Kata yang berserakan akan tersusun.</p>
+  </section>
+
+  <section id="masalah" class="band">
+    <div class="wrap two">
+      <div>
+        <p class="num">01</p>
+        <h2 data-i="m_h">Dua nilai yang memulai semuanya</h2>
+        <p data-i="m_p">Dua novel penulis yang sama dibacakan di siaran kurator. Keluhannya spesifik, jadi aturannya juga bisa spesifik.</p>
+      </div>
+      <div class="scores">
+        <figure class="score">
+          <div class="big">1<span>/10</span></div>
+          <figcaption><strong>Ubin Biru dari Ribeira</strong><span data-i="s1">Bahasa percakapan Jakarta, sulit dipahami pembaca dari daerah lain. Narasi pendek-pendek, hubungan antarkalimat kurang jelas.</span></figcaption>
+        </figure>
+        <figure class="score">
+          <div class="big">3<span>/10</span></div>
+          <figcaption><strong>Garam dan Mesiu</strong><span data-i="s2">Ketegangan dan sudut pandang berhasil. Tetapi "sama", "pas", "terus", dan "nyopotnya" terlalu lisan.</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="register" class="band">
+    <div class="wrap">
+      <p class="num">02</p>
+      <h2 data-i="r_h">Register di tengah</h2>
+      <p class="sub" data-i="r_p">Dua ujung sama-sama ditolak. Yang tersisa adalah kosakata sehari-hari yang dipahami semua daerah, dengan kalimat yang lancar.</p>
+      <blockquote class="quote"><p>"Bukan berarti seluruh narasi harus menggunakan bahasa baku ya, tapi sebaiknya tetap memilih kata dan ungkapan yang cukup umum agar cerita bisa dinikmati oleh pembaca dengan latar belakang yang beragam."</p><cite data-i="q_c">Kurator, siaran penilaian naskah</cite></blockquote>
+      <div class="scale">
+        <div class="end left"><h3 data-i="r_l">Terlalu kaku</h3><ul><li>tatkala</li><li>engkau</li><li>menyantap</li><li>sesungguhnya</li><li>telah, telah, telah</li></ul></div>
+        <div class="mid"><h3 data-i="r_m">Bahasa tengah</h3><ul><li>saat</li><li>kamu</li><li>makan</li><li>sebenarnya</li><li>sudah</li><li>tidak, seperti, saja</li></ul></div>
+        <div class="end right"><h3 data-i="r_r">Terlalu gaul</h3><ul><li>nggak, udah</li><li>kayak, aja</li><li>banget, bikin</li><li>sama, pas, terus</li><li>ngitung, nyopot</li></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <p class="num">03</p>
+      <h2 data-i="b_h">Bukan cari-ganti kata</h2>
+      <p class="sub" data-i="b_p">Mengganti "nggak" dengan "tidak" saja masih menyisakan kalimat yang terpotong. Skill ini menulis ulang paragraf utuh dan menyambung potongan dengan penghubung yang jelas.</p>
+      <div class="ba">
+        <article class="pane before">
+          <h3 data-i="b_b">Sebelum</h3>
+          <p>Kutuang ke baskom plastik dari kamar mandi. Pelan, segenggam-segenggam, biar nggak ada yang loncat ke lantai. Bunyinya kayak hujan di atap seng.</p>
+          <p>Kalengnya kosong. Dasarnya dilapisin kertas koran yang dilipat beberapa kali, pas seukuran kaleng, kayak alas kue.</p>
+        </article>
+        <article class="pane after">
+          <h3 data-i="b_a">Sesudah</h3>
+          <p>Kancing itu kutuang ke baskom plastik dari kamar mandi, pelan dan segenggam demi segenggam supaya tidak ada yang meloncat ke lantai. Bunyinya seperti hujan di atap seng.</p>
+          <p>Kalengnya kosong. Dasarnya dilapisi kertas koran yang dilipat beberapa kali, pas seukuran kaleng, seperti alas kue.</p>
+        </article>
+      </div>
+      <ol class="rules">
+        <li><b data-i="ru1h">Isi tetap.</b> <span data-i="ru1">Plot, urutan adegan, nama, angka, dialog, dan akhir bab tidak berubah.</span></li>
+        <li><b data-i="ru2h">Kalimat tersambung.</b> <span data-i="ru2">Potongan berurutan digabung dengan karena, sehingga, ketika, lalu, tetapi.</span></li>
+        <li><b data-i="ru3h">Pendek hanya di puncak.</b> <span data-i="ru3">Kalimat pendek disimpan untuk ketegangan, beberapa per adegan.</span></li>
+        <li><b data-i="ru4h">Tanpa bunga-bunga.</b> <span data-i="ru4">Detail konkret tetap, kiasan klise dan frasa khas mesin dibuang.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="cek" class="band">
+    <div class="wrap">
+      <p class="num">04</p>
+      <h2 data-i="c_h">Cek bab di sini</h2>
+      <p class="sub" data-i="c_p">Tempel satu bab. Pemeriksaan berjalan di browser kamu, teks tidak dikirim ke mana pun. Aturannya sama dengan scripts/cek.py.</p>
+      <div class="checker">
+        <textarea id="txt" spellcheck="false" aria-label="Teks bab"></textarea>
+        <div class="report">
+          <div class="meters">
+            <div class="meter"><span class="v" id="mWords">0</span><span class="k" data-i="k1">kata</span></div>
+            <div class="meter"><span class="v" id="mLisan">0</span><span class="k" data-i="k2">kata lisan</span></div>
+            <div class="meter"><span class="v" id="mKaku">0</span><span class="k" data-i="k3">kata kaku</span></div>
+            <div class="meter"><span class="v" id="mPendek">0%</span><span class="k" data-i="k4">kalimat di bawah 6 kata</span></div>
+          </div>
+          <div class="verdict" id="verdict"></div>
+          <div class="marked" id="marked"></div>
+        </div>
+      </div>
+      <div class="cbtns"><button class="btn" id="sample" data-i="c_s">Isi contoh</button><button class="btn" id="clear" data-i="c_c">Kosongkan</button></div>
+    </div>
+  </section>
+
+  <section id="pasang" class="band">
+    <div class="wrap two">
+      <div>
+        <p class="num">05</p>
+        <h2 data-i="p_h">Pasang dalam satu baris</h2>
+        <p data-i="p_p">Setelah dipasang, minta Claude Code menulis ulang bab dengan bahasa tengah. Skill ini memanggil lugas untuk pola tulisan mesin dan auditor bahasa untuk PUEBI.</p>
+      </div>
+      <div class="code">
+        <pre><code><span class="c"># pasang</span>
+git clone https://github.com/bryankwandou/novel-bahasa-tengah \
+  ~/.claude/skills/novel-bahasa-tengah
+
+<span class="c"># cek bab 1 sampai 50</span>
+python ~/.claude/skills/novel-bahasa-tengah/scripts/cek.py \
+  novel/bab 1 50 --min 1500</code></pre>
+        <button class="copy" id="copy" data-i="copy">Salin</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <p class="num">06</p>
+      <h2 data-i="t_h">Temuan terbaru</h2>
+      <p class="sub" data-i="t_p">Aturan berubah setiap ada temuan baru. Catatan lengkap ada di TEMUAN.md.</p>
+      <ul class="log" id="log"></ul>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p>Bahasa Tengah, oleh Bryan Kwandou. <span data-i="f">Lisensi MIT.</span></p>
+    <p><a href="https://github.com/bryankwandou/novel-bahasa-tengah">GitHub</a> · <a href="https://github.com/bryankwandou/lugas">lugas</a></p>
+  </div>
+</footer>
+
+<script src="assets/vendor/gsap.min.js"></script>
+<script src="assets/vendor/ScrollTrigger.min.js"></script>
+<script src="assets/vendor/lenis.min.js"></script>
+<script type="module" src="assets/site.js"></script>
+<script type="module" src="assets/scene.js"></script>
+</body>
+</html>
