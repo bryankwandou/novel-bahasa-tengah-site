@@ -41,6 +41,7 @@ $('#theme').onclick = () => { const t = root.dataset.theme === 'dark' ? 'light' 
 
 // Findings log, mirrored from TEMUAN.md in the skill repo.
 const LOG = [
+  ['2026-11-26', 'Dialog dicocokkan dengan 29 novel populer: 43 "mengapa" dan "apakah" di dialog diganti bentuk ucapan (kenapa, tanpa apakah). Kata gaul tetap tidak dipakai.', 'Dialogue matched against 29 popular novels: 43 written-only forms (mengapa, apakah) replaced with spoken ones. Slang still stays out.'],
   ['2026-11-26', 'Riset 29 novel populer (25 Wattpad teratas, 4 penulis KaryaKarsa): median kata lisan di narasi 5,1 per 1.000 kata. Versi lama kita 45 dan 51. Klaim kurator terbukti; dialog boleh lebih santai daripada narasi.', 'Study of 29 popular novels (top 25 on Wattpad, 4 KaryaKarsa writers): median 5.1 slang words per 1,000 in narration. Our old drafts: 45 and 51. The curator was right; dialogue may stay looser than narration.'],
   ['2026-11-26', '"Bilang" di narasi lolos dari pemeriksa lama (47 kali di dua novel). Kini ditandai terpisah dari dialog dan diganti "berkata".', '"Bilang" in narration slipped past the old checker (47 times across two novels). Now flagged apart from dialogue and replaced with "berkata".'],
   ['2026-11-26', 'Pola slop Indonesia (hiruk pikuk, lebih dari sekadar, menyelami, dimana) dari repo indonesian-writing-skills ditambahkan. Kedua novel: nol temuan.', 'Indonesian slop patterns (hiruk pikuk, lebih dari sekadar, menyelami, dimana) from indonesian-writing-skills were added. Both novels: zero hits.'],
