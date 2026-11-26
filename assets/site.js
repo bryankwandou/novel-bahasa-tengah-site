@@ -41,6 +41,8 @@ $('#theme').onclick = () => { const t = root.dataset.theme === 'dark' ? 'light' 
 
 // Findings log, mirrored from TEMUAN.md in the skill repo.
 const LOG = [
+  ['2026-11-26', '"Bilang" di narasi lolos dari pemeriksa lama (47 kali di dua novel). Kini ditandai terpisah dari dialog dan diganti "berkata".', '"Bilang" in narration slipped past the old checker (47 times across two novels). Now flagged apart from dialogue and replaced with "berkata".'],
+  ['2026-11-26', 'Pola slop Indonesia (hiruk pikuk, lebih dari sekadar, menyelami, dimana) dari repo indonesian-writing-skills ditambahkan. Kedua novel: nol temuan.', 'Indonesian slop patterns (hiruk pikuk, lebih dari sekadar, menyelami, dimana) from indonesian-writing-skills were added. Both novels: zero hits.'],
   ['2026-11-25', 'Dataset KBBI 1.453 pasangan diuji pada 100 bab: banyak salah positif (surat→surah, berjanji→barzanji) dan tidak memuat kata gaul. Hanya subset terverifikasi yang dipakai.', 'A 1,453-pair KBBI dataset was tested on 100 chapters: many false positives and no slang at all. Only a verified subset is used.'],
   ['2026-11-25', 'Kata kerja lisan berakhiran -in (diserahin, dilapisin, nungguin) lolos dari daftar lama. Kini ditandai.', 'Spoken -in verbs (diserahin, dilapisin, nungguin) slipped past the old list. Now flagged.'],
   ['2026-11-25', 'Kurator Garam dan Mesiu memuji ketegangan dari detail kecil dan POV orang pertama. Saat menulis ulang, dua hal itu dijaga.', 'The Garam dan Mesiu curator praised tension built from small details and first-person POV. Rewrites keep both.'],
